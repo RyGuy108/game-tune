@@ -1,0 +1,79 @@
+{
+  "name": "$25 pack",
+  "price": 25,
+  "claimed_rtp": 1.0,
+  "fees": {
+    "sellback": 0.05,
+    "withdrawal": 0.03,
+    "shipping": 5.0,
+    "cards_per_shipment": 1
+  },
+  "outcomes": [
+    {
+      "name": "Common A",
+      "tier": "common",
+      "value": 10,
+      "p": 0.2
+    },
+    {
+      "name": "Common B",
+      "tier": "common",
+      "value": 12,
+      "p": 0.18
+    },
+    {
+      "name": "Common C",
+      "tier": "common",
+      "value": 14,
+      "p": 0.17
+    },
+    {
+      "name": "Common D",
+      "tier": "common",
+      "value": 16,
+      "p": 0.15
+    },
+    {
+      "name": "Mid A",
+      "tier": "mid",
+      "value": 25,
+      "p": 0.08
+    },
+    {
+      "name": "Mid B",
+      "tier": "mid",
+      "value": 30,
+      "p": 0.07
+    },
+    {
+      "name": "Mid C",
+      "tier": "mid",
+      "value": 35,
+      "p": 0.05
+    },
+    {
+      "name": "Hit A",
+      "tier": "hit",
+      "value": 60,
+      "p": 0.05
+    },
+    {
+      "name": "Hit B",
+      "tier": "hit",
+      "value": 80,
+      "p": 0.03
+    },
+    {
+      "name": "Big A",
+      "tier": "big",
+      "value": 220,
+      "p": 0.018
+    },
+    {
+      "name": "Chase A",
+      "tier": "chase",
+      "value": 1300,
+      "p": 0.002
+    }
+  ]
+}
